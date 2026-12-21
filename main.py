@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Sorry I'm late, love — your chimney has a Ring camera, "
-    "a 'no soliciting' sign, and a raccoon bouncer who demanded ID and two cookies."
+    "Ho ho—hold on, sorry I'm late: your Ring filmed my chimney dive, "
+    "your raccoon bouncer charged a two-cookie cover, and naughty-listed ME."
 )
 
 
